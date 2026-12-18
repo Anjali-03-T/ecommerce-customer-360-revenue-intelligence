@@ -1,0 +1,20 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Raw datasets - do not upload
+data/raw/
+
+# Temporary files
+*.log
+*.tmp
+.ipynb_checkpoints/
+
+# Power BI temporary files
+*.tmp
+~$*
+data/processed/
